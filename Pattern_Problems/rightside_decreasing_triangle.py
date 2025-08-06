@@ -1,19 +1,19 @@
 n = int(input("Enter the number of rows?"))
 
-# methode 1
+# method 1
 for i in range(n):
-    for j in range(i+1):
-        print(" ", end = " ")
+    for j in range(i):
+        print(" ", end = "  ")
     for k in range(i,n):
-        print("*", end = " ")
+        print("*", end = "  ")
     print()
 
 
-# methode 2
+# method 2
 for i in range(n):
     row =""
-    for j in range(i+1):
-        row+= "  "
+    for j in range(i):
+        row+= "   "
     for k in range(i,n):
-        row+= "* "
+        row+= "*  "
     print(row)
